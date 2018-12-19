@@ -9,4 +9,4 @@ Here you can find some tips for the program.
 * Password manager saves passwords in the RAM only during running session.
 * Transparent window tool: changes transparency from 0 (fully transparent, invisible) to 255 (opaque). Use mouse scrolling above the tool window to change transparency by step 10, with Ctrl key by step 1, with Alt key by step 30. Use 0 or 1 keys on keyboard to hide/show target window; use Arrow Up/Down keys – they will be send to the target window.
 
-Open the project's <a href="https://github.com/Roman-Tarasiuk/WindowsTools">main page</a> (the Code tab) to read a general info.
+Open the project's <a href="https://github.com/Roman-Tarasiuk/WindowsTools">main page</a> (the Code section) to read a general info.
