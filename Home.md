@@ -8,6 +8,9 @@ Here you can find some tips for the program.
 \* – Toggle the big buttons once or twice using the toolbar button to reset the keyboard arrow keys behavior (after using of the big cropping buttons).
 * Password manager saves passwords in the RAM only during running session.
 * Transparent window tool: changes transparency from 0 (fully transparent, invisible) to 255 (opaque). Use mouse scrolling above the tool window to change transparency by step 10, with Ctrl key by step 1, with Alt key by step 30. Use 0 or 1 keys on keyboard to hide/show target window; use Arrow Up/Down keys – they will be send to the target window.
-* In a Notes window press Escape key to hide border and main menu.
+* Notes window shortcuts:<br>
+Escape – hides border and main menu;<br>
+Ctrl+N – creates new Notes window;<br>
+Ctrl+F4 – closes current Note (also Alt+F4).<br>
 
 Open the project's <a href="https://github.com/Roman-Tarasiuk/WindowsTools">main page</a> (the Code section) to read a general info.
