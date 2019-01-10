@@ -11,6 +11,6 @@ Here you can find some tips for the program.
 * Notes window shortcuts:<br>
 Escape – hides border and main menu;<br>
 Ctrl+N – creates new Notes window;<br>
-Ctrl+F4 – closes current Note (also Alt+F4).<br>
+Ctrl+W – closes current Note (also Ctrl+F4 and default Alt+F4).<br>
 
 Open the project's <a href="https://github.com/Roman-Tarasiuk/WindowsTools">main page</a> (the Code section) to read a general info.
