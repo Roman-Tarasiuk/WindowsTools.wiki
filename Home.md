@@ -7,7 +7,7 @@ Here you can find some tips for the program.
 * In Crop Image form, you can use the Arrow Up* and Arrow Left* keyboard buttons to crop image on the top and on the left accordingly; use the Shift or Alt+Arrow Up, Shift or Alt+Arrow Left to crop image on the bottom and on the right; the Control key changes the cropping step from 10px to 1 px. If you toggle and use big buttons to crop, cropping by keys with big step (10px) breaks to work (but cropping with small step (1px) continues to work).<br>
 \* – Toggle the big buttons once or twice using the toolbar button to reset the keyboard arrow keys behavior (after using of the big cropping buttons).
 * Password manager saves passwords in the RAM only during running session.
-* Transparent window tool: changes transparency from 0 (fully transparent, invisible) to 255 (opaque). Use mouse scrolling above the tool window to change transparency by step 10, with Ctrl key by step 1, with Alt key by step 30. Use 0 or 1 keys on keyboard to hide/show target window; use Arrow Up/Down keys – they will be send to the target window.
+* Transparent window tool: changes transparency from 0 (fully transparent, invisible) to 255 (opaque). Use mouse scrolling above the tool window to change transparency by step 10, with Ctrl key by step 1, with Alt key by step 30. Use 0 or 1 keys on keyboard to hide/show target window (double click and five single clicks do the same); use Arrow Up/Down keys – they will be send to the target window.
 * Notes window shortcuts:<br>
 Escape – hides border and main menu;<br>
 Ctrl+N – creates new Notes window;<br>
