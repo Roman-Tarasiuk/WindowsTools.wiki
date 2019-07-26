@@ -14,5 +14,6 @@ This tool can be used as a replacement for taskbar program's icon (shortcut) tha
 Escape – hides border and main menu;<br>
 Ctrl+N – creates new Notes window;<br>
 Ctrl+W – closes current Note (also Ctrl+F4 and default Alt+F4).<br>
+* Track inactive window: double click on the log textbox to toggle options checkboxes; drag window by any point (not control).
 
 Open the project's <a href="https://github.com/Roman-Tarasiuk/WindowsTools">main page</a> (the Code section) to read a general info.
